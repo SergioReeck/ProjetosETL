@@ -22,8 +22,9 @@ projeto(
     modulo="src.etl",
     modos=("full", "incremental"),
     modo_padrao="incremental",
-    tipo_agendamento="cron",
-    cron="*/1 * * * *",
+    tipo_agendamento="manual",
+    #intervalo=30,
+    #cron="*/1 * * * *",
 )
 
 
